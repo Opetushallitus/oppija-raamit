@@ -9,11 +9,10 @@
   text-decoration: none;
 }
 
-/* target Chrome (and Safari, but changing only outline color in Safari has no effect) */
-@media (-webkit-min-device-pixel-ratio:0) {
-  #header :any-link:focus, #header button:focus {
-    outline-color: white;
-  }
+#header :any-link:focus-visible,
+#header button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
 }
 
 .header-column {
