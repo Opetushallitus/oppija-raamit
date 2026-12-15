@@ -15,6 +15,10 @@
   outline-offset: 2px;
 }
 
+#header #header-overflow-menu-button:focus-visible {
+  outline-offset: -2px;
+}
+
 .header-column {
   max-width: 1200px;
   margin: 0 auto;
